@@ -29,3 +29,15 @@ Dunnhumby "The Complete Journey" (US grocery, 2,500 households, 2 years). Not in
 - `Coupon_analysis.ipynb` — full analysis (cleaning, matching, DiD, placebo, waste bridge)
 - `dashboard/` — Power BI dashboard screenshots
 - `pbi_exports/` — CSV extracts feeding the dashboard
+
+---
+
+### Dashboard
+
+**Headline results**
+
+![Dashboard hero page](dashboard/hero.png)
+
+**Parallel-trends check (credibility anchor)**
+
+![Weekly treated vs control trends](dashboard/trends.png)
