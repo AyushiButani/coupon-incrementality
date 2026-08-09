@@ -1,0 +1,11 @@
+# large database + write-ahead log
+journey.duckdb
+journey.duckdb.wal
+
+# raw dataset (has its own license; link it in README instead)
+data/
+
+# mac + jupyter junk
+.DS_Store
+.ipynb_checkpoints/
+**/.DS_Store
